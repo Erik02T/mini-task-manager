@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Mini Task Manager</h1>
+    <p class="subtitle">Prática de conceitos web: API, JSON, token, status code e endpoints</p>
+
+    <section class="card">
+      <h2>Login</h2>
+      <input type="email" id="email" placeholder="Digite seu email" />
+      <input type="password" id="password" placeholder="Digite sua senha" />
+      <button id="loginBtn">Entrar</button>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section class="card">
+      <h2>Nova tarefa</h2>
+      <input type="text" id="taskInput" placeholder="Digite uma tarefa" />
+      <button id="addTaskBtn">Adicionar tarefa</button>
+    </section>
+
+    <section class="card">
+      <h2>Lista de tarefas</h2>
+      <ul id="taskList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Painel de requisição/resposta</h2>
+      <pre id="apiPanel">Nenhuma requisição ainda.</pre>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
